@@ -1,0 +1,40 @@
+##-- Block de notas personal --##
+
+ Este Block de notas por si lo lees son todas las ideas o maneras de plantear las cosas que me 
+ van surgiendo, que voy encontrando y posteriormente algunas las implementaré, es como mi libreta pero digital
+
+  Tengo Pensando en general tener esta vision o perspectiva de la estructura "macro" del proyecto.
+
+   Voy a usarel siguiente Stack:
+
+Frontend: React + CSS (o Tailwind) 
+Backend: Node.js + Express
+Base de datos: MySQL
+Deploy: AWS EC2 + RDS
+___________________________
+
+Me estoy ayudando fuertemente con Cloud 4 y con Gemini para ir haciendo consultas (no el clasico: 
+"escribime este codigo"),lo uso para hacer consultas sobre el por qué de ciertas estructuras de datos 
+y conceptos mas abstractos, lo mas genial hasta ahora que me gusta y uso mucho son las 
+analogías.
+
+
+// Componentes de Layout
+├── Header.jsx
+├── Footer.jsx
+├── Layout.jsx
+
+// Componentes de productos/habitaciones  
+├── RoomCard.jsx
+├── RoomCarousel.jsx
+├── RoomGrid.jsx (para la vista con filtros)
+
+// Componentes de funcionalidad
+├── SearchFilters.jsx
+├── Calendar.jsx
+├── Pagination.jsx
+
+// Componentes de autenticación
+├── LoginForm.jsx
+├── AdminDashboard.jsx
+├── AddRoomForm.jsx
